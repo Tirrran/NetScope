@@ -1,0 +1,18 @@
+.DS_Store
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local/runtime data
+bookverse.db
+uploads/
+data/history.json
+data/history_last.json
+data/health_last.json
+data/settings.json
+data/notify.json
+data/reports/
+
